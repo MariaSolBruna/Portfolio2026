@@ -26,14 +26,14 @@ export const About: React.FC = () => {
   const profileImage = getProfileImage();
 
   return (
-    <section id="sobre-mi" className="relative py-14 border-t border-gray-100 dark:border-gray-900 transition-colors scroll-mt-20 overflow-hidden  bg-white dark:bg-[#171717]/40">
+    <section id="sobre-mi" className="relative py-14 border-t px-6 border-gray-100 dark:border-gray-900 transition-colors scroll-mt-20 overflow-hidden  bg-white dark:bg-[#171717]/40">
       <div className="relative z-10">
         <SectionHeader title="Sobre mí" />
         
         <div className="max-w-5xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-20 items-center">
           <div className="relative flex justify-center pt-4">
             {/* Contenedor violeta */}
-            <div className="w-64 h-80 md:w-72 md:h-96 bg-[#f2b0f5] rounded-[3.5rem] relative shadow-lg overflow-hidden flex items-end justify-center">
+            <div className="w-52 h-72 md:w-72 md:h-96 bg-[#f2b0f5] rounded-[3.5rem] relative shadow-lg overflow-hidden flex items-end justify-center">
               {profileImage ? (
                 <img 
                   src={profileImage} 
@@ -49,7 +49,7 @@ export const About: React.FC = () => {
             </div>
           </div>
           
-          <div className="flex flex-col justify-center space-y-6 text-xl text-gray-600 dark:text-gray-400 font-light leading-relaxed transition-colors max-w-lg mx-auto md:mx-0">
+          <div className="flex flex-col justify-center space-y-6 text-base text-gray-600 dark:text-gray-400 font-light leading-relaxed transition-colors max-w-lg mx-auto md:mx-0">
             <p className="text-gray-900 dark:text-white font-medium text-2xl">
               Diseño Gráfico - UX UI
             </p>

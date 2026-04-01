@@ -4,7 +4,7 @@ import { SectionHeader } from './SectionHeader';
 
 export const Contact: React.FC = () => {
   return (
-    <section id="contacto" className="relative py-12 border-t border-gray-100 dark:border-gray-900 transition-colors scroll-mt-20 overflow-hidden">
+    <section id="contacto" className="relative py-12 border-t px-6 border-gray-100 dark:border-gray-900 transition-colors scroll-mt-20 overflow-hidden">
       <div className="relative z-10">
         <SectionHeader title="Contacto" />
 

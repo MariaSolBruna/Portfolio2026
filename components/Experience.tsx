@@ -57,7 +57,7 @@ const experiences: ExperienceItem[] = [
 
 export const Experience: React.FC = () => {
   return (
-    <section id="experiencia" className="relative py-16 border-t border-gray-100 dark:border-gray-900 transition-colors scroll-mt-20 overflow-hidden bg-white dark:bg-[#171717]/40">
+    <section id="experiencia" className="relative py-16 px-6 border-t border-gray-100 dark:border-gray-900 transition-colors scroll-mt-20 overflow-hidden bg-white dark:bg-[#171717]/40">
       <div className="relative z-10">
         <SectionHeader title="Experiencia laboral" />
 

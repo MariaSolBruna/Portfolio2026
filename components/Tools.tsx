@@ -15,7 +15,7 @@ const tools = [
 
 export const Tools: React.FC = () => {
   return (
-    <section id="herramientas" className="relative py-12 border-t border-gray-100 dark:border-[#2e2e2e] transition-colors scroll-mt-20 overflow-hidden dark:bg-[#171717]/10 style={{ backgroundColor: 'hsl(var(--dark-section))' }}">
+    <section id="herramientas" className="relative py-12 border-t px-6 border-gray-100 dark:border-[#2e2e2e] transition-colors scroll-mt-20 overflow-hidden dark:bg-[#171717]/10 style={{ backgroundColor: 'hsl(var(--dark-section))' }}">
       <div className="relative z-10">
         <div className="mb-4">
           <div className="max-w-6xl mx-auto">
