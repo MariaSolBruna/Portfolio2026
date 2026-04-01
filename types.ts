@@ -6,6 +6,7 @@ export interface Project {
   imageUrl: string;
   description?: string;
   gallery?: string[];
+  layout?: 'grid' | 'sheet';
 }
 
 export interface NavItem {

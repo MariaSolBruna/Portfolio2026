@@ -1,14 +1,6 @@
 
 import React from 'react';
-
-const Star = ({ className }: { className?: string }) => (
-  <svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg" className={className}>
-    <path 
-      d="M100 20C100 80 120 100 180 100C120 100 100 120 100 180C100 120 80 100 20 100C80 100 100 80 100 20Z" 
-      fill="#f383f7" 
-    />
-  </svg>
-);
+import { SectionHeader } from './SectionHeader';
 
 const LocationIcon = ({ className }: { className?: string }) => (
   <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor" className={className}>
@@ -34,20 +26,9 @@ export const About: React.FC = () => {
   const profileImage = getProfileImage();
 
   return (
-    <section id="sobre-mi" className="relative py-8 border-t border-gray-100 dark:border-gray-900 transition-colors scroll-mt-20 overflow-hidden">
-      {/* Estrella Fondo Izquierda - Opacidad corregida a 0.1 */}
-      <Star className="absolute -left-24 bottom-10 w-64 md:w-80 opacity-[0.1] dark:opacity-[0.1] rotate-0 pointer-events-none" />
-      
-      {/* Estrella Fondo Derecha - Opacidad corregida a 0.1 */}
-      <Star className="absolute right-[-40px] top-20 w-48 opacity-[0.1] dark:opacity-[0.1] rotate-0 pointer-events-none" />
-      
+    <section id="sobre-mi" className="relative py-14 border-t border-gray-100 dark:border-gray-900 transition-colors scroll-mt-20 overflow-hidden  bg-white dark:bg-[#171717]/40">
       <div className="relative z-10">
-        <div className="bg-gray-50/50 dark:bg-gray-900/20 py-2 mb-20 px-6">
-          <div className="max-w-5xl mx-auto">
-            <h2 className="text-base font-bold uppercase tracking-[0.2em] text-gray-400 mb-2">Sobre mí</h2>
-            <div className="w-12 h-[2px] bg-gray-200 dark:bg-gray-800 transition-colors"></div>
-          </div>
-        </div>
+        <SectionHeader title="Sobre mí" />
         
         <div className="max-w-5xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-20 items-center">
           <div className="relative flex justify-center pt-4">
@@ -66,9 +47,6 @@ export const About: React.FC = () => {
               )}
               <div className="absolute top-0 left-0 w-full h-1/2 bg-gradient-to-b from-white/20 to-transparent pointer-events-none"></div>
             </div>
-            
-            {/* Estrella Decorativa Marco - AHORA TAMBIÉN CON OPACIDAD 0.1 */}
-            <Star className="absolute -bottom-4 -right-2 w-12 h-12 z-20 opacity-[0.1] dark:opacity-[0.1]" />
           </div>
           
           <div className="flex flex-col justify-center space-y-6 text-xl text-gray-600 dark:text-gray-400 font-light leading-relaxed transition-colors max-w-lg mx-auto md:mx-0">

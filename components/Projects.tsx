@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { Project } from '../types';
+import { SectionHeader } from './SectionHeader';
 
 const Star = ({ className }: { className?: string }) => (
   <svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg" className={className}>
@@ -197,7 +198,7 @@ const ProjectImage: React.FC<{ src: string, alt: string, onError: () => void, la
 
   return (
     <div className="flex justify-center w-full">
-      <div className="relative overflow-hidden rounded-2xl bg-gray-50 dark:bg-gray-900/40 border border-gray-100 dark:border-gray-800 shadow-sm inline-block group">
+      <div className="relative overflow-hidden rounded-2xl bg-gray-50 dark:bg-[#232323]/40 border border-gray-100 dark:border-[#2e2e2e] shadow-sm inline-block group">
         <img 
           src={src} 
           alt={alt}
@@ -231,12 +232,7 @@ export const Projects: React.FC = () => {
       <Star className="absolute -left-20 bottom-40 w-48 md:w-64 opacity-[0.1] dark:opacity-[0.1] rotate-0 pointer-events-none" />
       
       <div className="relative z-10">
-        <div className="bg-gray-50/50 dark:bg-gray-900/20 py-2 mb-16 px-6">
-          <div className="max-w-6xl mx-auto">
-            <h2 className="text-base font-bold uppercase tracking-[0.2em] text-gray-400 mb-2">Trabajos seleccionados</h2>
-            <div className="w-12 h-[2px] bg-gray-200 dark:bg-gray-800 transition-colors"></div>
-          </div>
-        </div>
+        <SectionHeader title="Trabajos seleccionados" />
 
         <div className="max-w-6xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-20">
           {projects.map((project) => (
@@ -245,7 +241,7 @@ export const Projects: React.FC = () => {
               className="group project-card relative cursor-pointer"
               onClick={() => setSelectedProject(project)}
             >
-              <div className="overflow-hidden rounded-[2.5rem] bg-gray-100 dark:bg-gray-900 mb-6 aspect-[3/2] transition-colors relative z-20 shadow-sm border border-gray-50 dark:border-gray-800">
+              <div className="overflow-hidden rounded-[2.5rem] bg-gray-100 dark:bg-[#232323] mb-6 aspect-[3/2] transition-colors relative z-20 shadow-sm border border-gray-50 dark:border-[#2e2e2e]">
                 {!imageErrors[`p-${project.id}`] ? (
                   <img 
                     src={project.imageUrl} 
@@ -275,15 +271,15 @@ export const Projects: React.FC = () => {
           className="fixed inset-0 z-[100] flex items-center justify-center p-4 md:p-6"
           onClick={() => setSelectedProject(null)}
         >
-          <div className="absolute inset-0 bg-white/80 dark:bg-black/95 backdrop-blur-lg transition-opacity"></div>
+<div className="absolute inset-0 bg-white/80 dark:bg-[#171717]/90 backdrop-blur-lg transition-opacity"></div>
           
           <div 
-            className="relative bg-white dark:bg-[#0c0c0c] w-full max-w-6xl max-h-[92vh] overflow-y-auto rounded-[2.5rem] shadow-2xl border border-gray-100 dark:border-gray-800 animate-in fade-in zoom-in duration-300"
+            className="relative bg-white dark:bg-[#171717] w-full max-w-6xl max-h-[92vh] overflow-y-auto rounded-[2.5rem] shadow-2xl border border-gray-100 dark:border-[#2e2e2e] animate-in fade-in zoom-in duration-300"
             onClick={(e) => e.stopPropagation()}
           >
             <button 
               onClick={() => setSelectedProject(null)}
-              className="absolute top-6 right-6 p-2.5 rounded-full bg-gray-50/80 dark:bg-gray-900/80 backdrop-blur text-gray-500 hover:text-black dark:hover:text-white transition-all z-40 border border-gray-100 dark:border-gray-800 shadow-sm"
+              className="absolute top-6 right-6 p-2.5 rounded-full bg-gray-50/80 dark:bg-[#242424]/80 backdrop-blur text-gray-500 hover:text-black dark:hover:text-white transition-all z-40 border border-gray-100 dark:border-[#2e2e2e] shadow-sm"
             >
               <CloseIcon />
             </button>
@@ -301,7 +297,7 @@ export const Projects: React.FC = () => {
 
               {selectedProject.layout === 'sheet' ? (
                 /* LAYOUT ESPECIAL: SÁBANA (Sheet) */
-                <div className="w-[95%] mx-auto overflow-hidden rounded-3xl border border-gray-100 dark:border-gray-800 shadow-xl flex flex-col bg-gray-50 dark:bg-gray-900/20">
+                <div className="w-[95%] mx-auto overflow-hidden rounded-3xl border border-gray-100 dark:border-[#2e2e2e] shadow-xl flex flex-col bg-gray-50 dark:bg-[#232323]/20">
                   {selectedProject.gallery?.map((img, idx) => (
                     <div key={idx} className="w-full">
                       {!imageErrors[`g-${selectedProject.id}-${idx}`] ? (
@@ -312,7 +308,7 @@ export const Projects: React.FC = () => {
                           layout="sheet"
                         />
                       ) : (
-                        <div className="w-full bg-gray-50 dark:bg-gray-900/50 p-20 text-center">
+                        <div className="w-full bg-gray-50 dark:bg-[#232323]/50 p-20 text-center">
                           <p className="text-[10px] font-bold text-gray-400 uppercase tracking-widest">Contenido no disponible</p>
                         </div>
                       )}
@@ -335,7 +331,7 @@ export const Projects: React.FC = () => {
                           onError={() => handleImageError(`g-${selectedProject.id}-${idx}`)}
                         />
                       ) : (
-                        <div className="w-full aspect-video flex flex-col items-center justify-center bg-gray-50 dark:bg-gray-900/50 rounded-3xl p-6 text-center border border-dashed border-gray-200 dark:border-gray-800">
+                        <div className="w-full aspect-video flex flex-col items-center justify-center bg-gray-50 dark:bg-[#232323]/50 rounded-3xl p-6 text-center border border-dashed border-gray-200 dark:border-[#2e2e2e]">
                           <p className="text-[10px] font-bold text-gray-400 uppercase tracking-widest">Archivo no disponible</p>
                         </div>
                       )}

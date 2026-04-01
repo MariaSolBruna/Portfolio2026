@@ -5,9 +5,8 @@ import { NavItem } from '../types';
 import logo from '../images/logo.png'; 
 
 const navItems: NavItem[] = [
-  { label: 'Trabajos', href: '#trabajos' },
+  { label: 'Trabajos', href: '#uxui' },
   { label: 'Sobre mí', href: '#sobre-mi' },
-  { label: 'Herramientas', href: '#herramientas' },
   { label: 'Experiencia', href: '#experiencia' },
   { label: 'Contacto', href: '#contacto' },
 ];
@@ -31,7 +30,7 @@ export const Navbar: React.FC<NavbarProps> = ({ toggleTheme, isDarkMode }) => {
   };
 
   return (
-    <nav className="fixed top-0 left-0 w-full z-50 bg-white/90 dark:bg-[#0a0a0a]/90 backdrop-blur-md border-b border-gray-100 dark:border-gray-900 transition-all duration-300">
+    <nav className="fixed top-0 left-0 w-full z-50 bg-white/90 dark:bg-[#171717]/90 backdrop-blur-md border-b border-gray-100 dark:border-[#2e2e2e] transition-all duration-300">
       <div className="max-w-6xl mx-auto px-6 h-20 flex items-center justify-between">
         <a 
           href="#" 
@@ -64,7 +63,7 @@ export const Navbar: React.FC<NavbarProps> = ({ toggleTheme, isDarkMode }) => {
 
           <button 
             onClick={toggleTheme}
-            className="p-2.5 rounded-full bg-gray-50 dark:bg-gray-900 text-gray-800 dark:text-gray-200 hover:scale-110 active:scale-95 transition-all duration-200 border border-gray-100 dark:border-gray-800"
+            className="p-2.5 rounded-full bg-gray-50 dark:bg-[#232323] text-gray-800 dark:text-[#ebebeb] hover:scale-110 active:scale-95 transition-all duration-200 border border-gray-100 dark:border-[#3d3d3d]"
             aria-label="Alternar modo oscuro"
           >
             {isDarkMode ? (

@@ -1,7 +1,9 @@
 import React, { useState, useEffect } from 'react';
 import { Navbar } from './components/Navbar';
 import { Hero } from './components/Hero';
-import { Projects } from './components/Projects';
+import { UxUi } from './components/UxUi';
+import { Branding } from './components/Branding';
+import { Rrss } from './components/Rrss';
 import { About } from './components/About';
 import { Tools } from './components/Tools';
 import { Experience } from './components/Experience';
@@ -35,7 +37,9 @@ const App: React.FC = () => {
       <Navbar toggleTheme={toggleTheme} isDarkMode={isDarkMode} />
       <main>
         <Hero />
-        <Projects />
+        <UxUi />
+        <Branding />
+        <Rrss />
         <About />
         <Tools />
         <Experience />
